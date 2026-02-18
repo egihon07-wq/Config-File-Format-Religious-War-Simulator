@@ -43,7 +43,7 @@ Chronicles the predictable cycle of configuration format migrations, from JSON t
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/anucjzmxuat-del/Config-File-Format-Religious-War-Simulator.git
+git clone https://github.com/egihon07-wq/Config-File-Format-Religious-War-Simulator.git
 cd Config-File-Format-Religious-War-Simulator
 ```
 
@@ -179,7 +179,7 @@ This project is a humorous take on the real (and often heated) debates about con
 
 ## 👥 Authors
 
-- **anucjzmxuat-del** - Initial work
+- **egihon07-wq** - Initial work
 
 ## 🙏 Acknowledgments
 
